@@ -18,9 +18,9 @@ Language: C
 Compiler: GCC (or MinGW on Windows)
 
 ## 📂 File Structure
-ATM_Project/
-└─ src/
-└─ atm.c
+    ATM_Project/
+    └─ src/
+    └─ atm.c
 
 ## ⏳ Future Improvements
 - Withdraw & Deposit system
